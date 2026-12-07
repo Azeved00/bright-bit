@@ -11,6 +11,7 @@ in
 {
     imports = [ 
         ./firefox 
+        ./librewolf
         ./nvim
         ./tmux
         ./lf
@@ -29,6 +30,7 @@ in
 
     config = mkIf cfg.enable {
         bright-bit.user.firefox.enable = true;
+        bright-bit.user.librewolf.enable = true;
         bright-bit.user.rofi.enable = true;
         bright-bit.user.prompt.enable = true;
         bright-bit.user.fastfetch.enable = true;
