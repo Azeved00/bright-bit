@@ -12,7 +12,7 @@ in
         programs.rofi =  {
             settings.font = "JetBrainsMono Nerd Font Medium 13";
             
-            settings.location = "center";
+            settings.location = 0;
             settings.extraConfig = {
                 show-icons = true;
 
