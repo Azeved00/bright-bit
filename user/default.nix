@@ -17,6 +17,9 @@ in
         ./lf
         ./fastfetch
         ./prompt
+        ./gtk.nix
+        ./qt.nix
+        ./dconf.nix
 
         alacritty
         dunst
@@ -40,5 +43,8 @@ in
         bright-bit.user.tmux.enable = true;
         bright-bit.user.alacritty.enable = true;
         bright-bit.user.i3.enable = true;
+        bright-bit.user.dconf.enable = true;
+        bright-bit.user.gtk.enable = true;
+        bright-bit.user.qt.enable = true;
     };
 }
